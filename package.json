@@ -42,7 +42,7 @@
     "markdown-it-bracketed-spans": "^1.0.3",
     "markdown-it-container":  "^4.0.0",
     "markdown-it-deflist": "^4.0.0",
-    "markdown-it-footnote":  "^4.0.0",
+    "markdown-it-footnote":  "^4.1.0",
     "markdown-it-implicit-figures": "^0.12.0",
     "markdown-it-gridtables":  "^0.6.0",
     "markdown-it-sub": "^2.0.0",
